@@ -32,7 +32,7 @@
 - [Тату лев на груди или плече: как отделить морду от гривы](articles/eskizy-i-kompozitsiya/tatu-lev-portret-griva-na-grudi.md)
 - [Тату змея: как построить витки вокруг руки или ноги](articles/eskizy-i-kompozitsiya/tatu-zmeya-vitki-na-tele.md)
 - [Тату дракон: как провести длинный силуэт по руке или спине](articles/eskizy-i-kompozitsiya/tatu-drakon-kompozitsiya-na-tele.md)
-- [Психология татуировки: как выбрать рисунок, который останется вашим](articles/eskizy-i-kompozitsiya/psihologiya-tatu-identichnost-vybor.md)
+- [Психология татуировки: как отделить мотив от его художественного выражения](articles/eskizy-i-kompozitsiya/psihologiya-tatu-identichnost-vybor.md)
 - [Что будет с татуировкой при похудении, наборе мышц или изменении объёма тела](articles/eskizy-i-kompozitsiya/tatu-pohudenie-nabor-massy.md)
 - [Татуировка-браслет: как замкнуть узор вокруг запястья](articles/eskizy-i-kompozitsiya/tatu-braslet-zamknut-ornament.md)
 - [Большая татуировка на спине: центр, лопатки и нижняя часть](articles/eskizy-i-kompozitsiya/tatu-na-spine-tsentr-i-lopatki.md)
@@ -60,7 +60,7 @@
 
 ### Стили и художественный язык (18)
 
-- [Киберсигилизм: когда отсутствие вкуса выдают за стиль](articles/stili/kibersigilizm-kritika.md)
+- [Киберсигилизм: где визуальный эффект подменяет художественное решение](articles/stili/kibersigilizm-kritika.md)
 - [Киберсигилизм в татуировке: что это за стиль и откуда он взялся](articles/stili/kibersigilizm-chto-eto.md)
 - [Тату волк: как сохранить характер взгляда и форму морды](articles/stili/tatu-volk-portret-vzglyad-i-sherst.md)
 - [Сюрреализм в татуировке: как соединять невозможные формы без визуального хаоса](articles/stili/tatu-surrealizm-kompozitsiya.md)
@@ -81,7 +81,7 @@
 
 ### Культура, символы и сюжеты (22)
 
-- [Неотрайбл — болезнь современной молодёжи или парадокс массовой индивидуальности?](articles/simvoly-i-kultura/neotraybl-molodezh-trend.md)
+- [Неотрайбл: как поиск индивидуальности становится модой](articles/simvoly-i-kultura/neotraybl-molodezh-trend.md)
 - [Тату знак зодиака: от символа к авторскому рисунку](articles/simvoly-i-kultura/tatu-znak-zodiaka-avtorskaya-grafika.md)
 - [Тату солнце и луна: как соединить два образа в одной композиции](articles/simvoly-i-kultura/tatu-solntse-luna-kompozitsiya.md)
 - [Тату валькирия: как создать выразительный мифологический образ](articles/simvoly-i-kultura/tatu-valkiriya-obraz-i-kompozitsiya.md)
