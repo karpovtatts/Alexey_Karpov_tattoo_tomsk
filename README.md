@@ -1,6 +1,6 @@
 # Алексей Карпов | KARPOVTATTS — статьи о татуировках в Томске
 
-**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 164 статьи из журнала KARPOVTATTS.**
+**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 174 статьи из журнала KARPOVTATTS.**
 
 [Официальный сайт](https://tattookarpov.ru/) · [О мастере](https://tattookarpov.ru/#about) · [Работы](https://tattookarpov.ru/raboty.html) · [Журнал](https://tattookarpov.ru/stati-o-tatuirovkah.html) · [Написать в VK](https://vk.me/karpovtatts) · [Telegram](https://t.me/karpovtatts)
 
@@ -23,7 +23,7 @@
 
 Всё содержание сгруппировано по основной рубрике. Дополнительные темы указаны внутри каждой статьи.
 
-### Эскизы, анатомия и композиция (30)
+### Эскизы, анатомия и композиция (32)
 
 - [Тату на голени и икре: как выбрать композицию, которая работает в движении](articles/eskizy-i-kompozitsiya/tatu-na-goleni-ikre-kompozitsiya.md)
 - [Мужская татуировка на плече: как построить крупный рисунок с переходом на бицепс и спину](articles/eskizy-i-kompozitsiya/muzhskaya-tatu-na-pleche-perehod-rukav.md)
@@ -55,6 +55,8 @@
 - [Когда покажут эскиз тату и какие правки стоит согласовать заранее](articles/eskizy-i-kompozitsiya/kogda-pokazhut-eskiz-tatu.md)
 - [Как выбрать масштаб тату на теле, если эскиз отлично выглядит только на экране](articles/eskizy-i-kompozitsiya/masshtab-eskiza-na-tele.md)
 - [Как выбирать направление рисунка на предплечье: к себе или к зрителю?](articles/eskizy-i-kompozitsiya/napravlenie-tatu-na-predpleche.md)
+- [Как проверить читаемость татуировки с двух метров?](articles/eskizy-i-kompozitsiya/kak-proverit-chitaemost-tatu-s-dvuh-metrov.md)
+- [Почему мозг узнаёт лицо по пятнам, даже если мелкие детали пропали?](articles/eskizy-i-kompozitsiya/pochemu-mozg-uznaet-litso-po-pyatnam.md)
 
 ### Стили и художественный язык (18)
 
@@ -137,12 +139,14 @@
 - [Татуировка и препараты, влияющие на свёртывание крови: о чём спросить врача](articles/kozha/tatu-i-preparaty-svertyvaemost.md)
 - [Татуировка при псориазе и экземе: почему сначала нужно поговорить с дерматологом](articles/kozha/tatu-pri-psoriaze-i-ekzeme.md)
 
-### Пигменты и цвет (4)
+### Пигменты и цвет (6)
 
 - [Белые блики в татуировке: когда лучше оставить кожу](articles/pigment/beliy-pigment-ili-kozha-v-tatu.md)
 - [Реакция кожи на татуировку: когда нужен врач](articles/pigment/allergiya-na-tatu-pigment-tomsk.md)
 - [Что в составе тату-краски и о чём на самом деле говорит этикетка](articles/pigment/chto-v-sostave-tatu-kraski.md)
 - [Почему о реакциях на красный пигмент говорят чаще? Не каждое «красное» — одна краска](articles/pigment/pochemu-krasnyy-pigment.md)
+- [Почему чёрная татуировка кажется синей? Можно ли по оттенку судить о краске?](articles/pigment/pochemu-chernaya-tatu-sineet.md)
+- [Аллергия на никель и татуировка: значит ли реакция на серьги, что нельзя делать тату?](articles/pigment/tatu-i-allergiya-na-metally.md)
 
 ### Перекрытия и коррекция (12)
 
@@ -159,11 +163,13 @@
 - [Перекрыть тату сейчас или сначала осветлить: сравниваем два эскиза](articles/perekrytiya/perekrytie-ili-osvetlenie.md)
 - [Можно ли перекрыть чёрную татуировку без лазера?](articles/perekrytiya/perekrytie-staroy-tatuirovki.md)
 
-### Первая татуировка (3)
+### Первая татуировка (5)
 
 - [Как выбрать место для первой татуировки](articles/pervaya-tatu/mesto-dlya-pervoy-tatuirovki.md)
 - [Как подготовиться к сеансу тату](articles/pervaya-tatu/kak-podgotovitsya-k-seansu-tatu.md)
 - [Первая татуировка: какие сведения сохранить до сеанса и после него](articles/pervaya-tatu/chto-uznat-pered-pervym-seansom.md)
+- [Татуировка перед отпуском: стоит ли делать её до поездки на море?](articles/pervaya-tatu/tatu-pered-otpuskom.md)
+- [Можно ли сделать две татуировки за один день, если раньше их не было?](articles/pervaya-tatu/dve-tatu-za-odin-den.md)
 
 ### Выбор мастера и запись (6)
 
@@ -182,15 +188,18 @@
 - [Предоплата за тату: что уточнить до перевода](articles/tseny/predoplata-za-tatu.md)
 - [Сколько стоит татуировка в Томске](articles/tseny/skolko-stoit-tatuirovka-v-tomske.md)
 
-### Боль и ощущения (3)
+### Боль и ощущения (4)
 
 - [Насколько больно делать тату и как договориться о паузах](articles/bol/naskolko-bolno-delat-tatu.md)
 - [Почему татуировка в одном месте ощущается иначе, чем в другом?](articles/bol/pochemu-bol-ot-tatu-raznaya.md)
 - [Обезболивающие кремы для татуировки: почему я не советую выбирать по отзывам](articles/bol/obezbolivayushchie-kremy.md)
+- [Что делать, если на сеансе тату закружилась голова или стало плохо?](articles/bol/golovokruzhenie-na-tatu-seanse.md)
 
-### Мифы о татуировках (1)
+### Мифы о татуировках (3)
 
 - [10 мифов о татуировках — что правда, а что нет](articles/mify/10-mifov-o-tatuirovkah.md)
+- [Можно ли сдавать кровь с татуировкой? Сколько ждать в России в 2027 году](articles/mify/tatu-i-donorstvo-krovi.md)
+- [Существуют ли татуировки, которые действительно исчезают сами? Что известно о таких чернилах](articles/mify/ischezayushchaya-tatuirovka.md)
 
 ### Другие вопросы (2)
 
@@ -233,10 +242,11 @@
 - [Это зажившая татуировка или просто удачное фото?](articles/voprosy-o-tatuirovkah/kak-proverit-foto-zazhivshey-tatu.md)
 - [Татуировки и лимфома: что означает «риск на 21% выше»?](articles/voprosy-o-tatuirovkah/issledovanie-tatu-svyaz-ne-prichina.md)
 
-### Безопасность и гигиена (2)
+### Безопасность и гигиена (3)
 
 - [Как проверить гигиену тату-студии, если вы не специалист](articles/bezopasnost-i-gigiena/kak-proverit-gigienu-studii.md)
 - [Друг сделал тебе татуировку дома: что делать, если это уже случилось](articles/bezopasnost-i-gigiena/esli-drug-nakolol-tochku.md)
+- [Можно ли удалить татуировку кремом? Почему светлеющее пятно ещё не означает удаление](articles/bezopasnost-i-gigiena/krem-dlya-udaleniya-tatu.md)
 
 ## Редакционная политика и происхождение материалов
 
