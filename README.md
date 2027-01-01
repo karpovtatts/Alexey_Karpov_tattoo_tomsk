@@ -1,6 +1,6 @@
 # Алексей Карпов | KARPOVTATTS — статьи о татуировках в Томске
 
-**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 154 статьи из журнала KARPOVTATTS.**
+**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 164 статьи из журнала KARPOVTATTS.**
 
 [Официальный сайт](https://tattookarpov.ru/) · [О мастере](https://tattookarpov.ru/#about) · [Работы](https://tattookarpov.ru/raboty.html) · [Журнал](https://tattookarpov.ru/stati-o-tatuirovkah.html) · [Написать в VK](https://vk.me/karpovtatts) · [Telegram](https://t.me/karpovtatts)
 
@@ -125,7 +125,7 @@
 - [Как меняется татуировка после заживления и с годами](articles/zazhivlenie-i-uhod/kak-menyaetsya-tatuirovka-so-vremenem.md)
 - [Уход после первой татуировки: что делать, если забыли инструкцию](articles/zazhivlenie-i-uhod/uhod-za-tatuirovkoy.md)
 
-### Кожа и особенности тела (6)
+### Кожа и особенности тела (9)
 
 - [Татуировка на растяжках: можно ли изменить их внешний вид рисунком](articles/kozha/tatu-na-rastyazhkah-chto-uchest.md)
 - [МРТ с татуировкой: что сказать заранее и когда сообщить о жжении кожи](articles/kozha/mrt-s-tatuirovkoy-chto-skazat-personalu.md)
@@ -133,11 +133,16 @@
 - [Татуировка при беременности и грудном вскармливании](articles/kozha/tatu-i-beremennost-tomsk.md)
 - [Тату на родинку или рядом — можно ли делать](articles/kozha/rodinka-i-tatu-tomsk.md)
 - [Тату при фолликулярном кератозе — можно ли делать](articles/kozha/follikulyarnyy-keratoz-tatu-tomsk.md)
+- [Татуировка и сахарный диабет: что обсудить с врачом до сеанса](articles/kozha/tatu-i-diabet.md)
+- [Татуировка и препараты, влияющие на свёртывание крови: о чём спросить врача](articles/kozha/tatu-i-preparaty-svertyvaemost.md)
+- [Татуировка при псориазе и экземе: почему сначала нужно поговорить с дерматологом](articles/kozha/tatu-pri-psoriaze-i-ekzeme.md)
 
-### Пигменты и цвет (2)
+### Пигменты и цвет (4)
 
 - [Белые блики в татуировке: когда лучше оставить кожу](articles/pigment/beliy-pigment-ili-kozha-v-tatu.md)
 - [Реакция кожи на татуировку: когда нужен врач](articles/pigment/allergiya-na-tatu-pigment-tomsk.md)
+- [Что в составе тату-краски и о чём на самом деле говорит этикетка](articles/pigment/chto-v-sostave-tatu-kraski.md)
+- [Почему о реакциях на красный пигмент говорят чаще? Не каждое «красное» — одна краска](articles/pigment/pochemu-krasnyy-pigment.md)
 
 ### Перекрытия и коррекция (12)
 
@@ -154,10 +159,11 @@
 - [Перекрыть тату сейчас или сначала осветлить: сравниваем два эскиза](articles/perekrytiya/perekrytie-ili-osvetlenie.md)
 - [Можно ли перекрыть чёрную татуировку без лазера?](articles/perekrytiya/perekrytie-staroy-tatuirovki.md)
 
-### Первая татуировка (2)
+### Первая татуировка (3)
 
 - [Как выбрать место для первой татуировки](articles/pervaya-tatu/mesto-dlya-pervoy-tatuirovki.md)
 - [Как подготовиться к сеансу тату](articles/pervaya-tatu/kak-podgotovitsya-k-seansu-tatu.md)
+- [Первая татуировка: какие сведения сохранить до сеанса и после него](articles/pervaya-tatu/chto-uznat-pered-pervym-seansom.md)
 
 ### Выбор мастера и запись (6)
 
@@ -176,9 +182,11 @@
 - [Предоплата за тату: что уточнить до перевода](articles/tseny/predoplata-za-tatu.md)
 - [Сколько стоит татуировка в Томске](articles/tseny/skolko-stoit-tatuirovka-v-tomske.md)
 
-### Боль и ощущения (1)
+### Боль и ощущения (3)
 
 - [Насколько больно делать тату и как договориться о паузах](articles/bol/naskolko-bolno-delat-tatu.md)
+- [Почему татуировка в одном месте ощущается иначе, чем в другом?](articles/bol/pochemu-bol-ot-tatu-raznaya.md)
+- [Обезболивающие кремы для татуировки: почему я не советую выбирать по отзывам](articles/bol/obezbolivayushchie-kremy.md)
 
 ### Мифы о татуировках (1)
 
@@ -224,6 +232,11 @@
 - [Нашёл красивый знак для тату. Как понять, что он значит не только для меня?](articles/voprosy-o-tatuirovkah/simvol-tatu-v-drugoy-kulture.md)
 - [Это зажившая татуировка или просто удачное фото?](articles/voprosy-o-tatuirovkah/kak-proverit-foto-zazhivshey-tatu.md)
 - [Татуировки и лимфома: что означает «риск на 21% выше»?](articles/voprosy-o-tatuirovkah/issledovanie-tatu-svyaz-ne-prichina.md)
+
+### Безопасность и гигиена (2)
+
+- [Как проверить гигиену тату-студии, если вы не специалист](articles/bezopasnost-i-gigiena/kak-proverit-gigienu-studii.md)
+- [Друг сделал тебе татуировку дома: что делать, если это уже случилось](articles/bezopasnost-i-gigiena/esli-drug-nakolol-tochku.md)
 
 ## Редакционная политика и происхождение материалов
 
