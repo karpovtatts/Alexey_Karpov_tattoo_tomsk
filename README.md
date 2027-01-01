@@ -53,7 +53,7 @@
 - [Как проверить положение и размер тату по трансферу до начала сеанса](articles/eskizy-i-kompozitsiya/proverit-polozhenie-tatu-po-transferu.md)
 - [Эскиз не нравится в день сеанса: что сказать до начала работы](articles/eskizy-i-kompozitsiya/eskiz-ne-nravitsya-v-den-seansa.md)
 - [Когда покажут эскиз тату и какие правки стоит согласовать заранее](articles/eskizy-i-kompozitsiya/kogda-pokazhut-eskiz-tatu.md)
-- [Как выбрать масштаб тату на теле, если эскиз отлично выглядит только на экране](articles/eskizy-i-kompozitsiya/masshtab-eskiza-na-tele.md)
+- [Как выбрать размер татуировки в сантиметрах и проверить его на теле](articles/eskizy-i-kompozitsiya/masshtab-eskiza-na-tele.md)
 - [Как выбирать направление рисунка на предплечье: к себе или к зрителю?](articles/eskizy-i-kompozitsiya/napravlenie-tatu-na-predpleche.md)
 - [Как проверить читаемость татуировки с двух метров?](articles/eskizy-i-kompozitsiya/kak-proverit-chitaemost-tatu-s-dvuh-metrov.md)
 - [Почему мозг узнаёт лицо по пятнам, даже если мелкие детали пропали?](articles/eskizy-i-kompozitsiya/pochemu-mozg-uznaet-litso-po-pyatnam.md)
