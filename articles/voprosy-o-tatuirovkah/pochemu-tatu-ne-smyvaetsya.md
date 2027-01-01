@@ -1,8 +1,8 @@
 # Кожа обновляется. Почему тогда татуировка не смывается?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-pochemu-tatu-ne-smyvaetsya.html](https://tattookarpov.ru/atlas-pochemu-tatu-ne-smyvaetsya.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-pochemu-tatu-ne-smyvaetsya.html](https://tattookarpov.ru/spravochnik-pochemu-tatu-ne-smyvaetsya.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 Если нарисовать точку ручкой рядом с точкой старой татуировки, с виду они могут быть одинаковыми. Помой руку несколько раз: одна пропадёт, другая останется. Дело не в том, что у тату-мастера особенно водостойкая краска. Ручка оставила след **на коже**, а цвет зажившей татуировки находится **внутри кожи**.

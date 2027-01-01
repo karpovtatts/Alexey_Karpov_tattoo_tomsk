@@ -1,8 +1,8 @@
 # Ребёнок рисует татуировки в тетради. Что спросить вместо «зачем тебе это»?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-rebenok-risuet-tatu-na-bumage.html](https://tattookarpov.ru/atlas-rebenok-risuet-tatu-na-bumage.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-rebenok-risuet-tatu-na-bumage.html](https://tattookarpov.ru/spravochnik-rebenok-risuet-tatu-na-bumage.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 На полях тетради шесть почти одинаковых змей. У одной голова повёрнута, у другой хвост толще. Взрослый видит татуировку и уже решает, разрешать её или нет. А ребёнок, возможно, полчаса разбирался, как нарисовать змею так, чтобы она не была похожа на шнурок.

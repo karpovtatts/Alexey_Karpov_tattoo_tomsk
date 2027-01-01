@@ -1,8 +1,8 @@
 # Это зажившая татуировка или просто удачное фото?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-kak-proverit-foto-zazhivshey-tatu.html](https://tattookarpov.ru/atlas-kak-proverit-foto-zazhivshey-tatu.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-kak-proverit-foto-zazhivshey-tatu.html](https://tattookarpov.ru/spravochnik-kak-proverit-foto-zazhivshey-tatu.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 На одном кадре у волка чёрная морда и два светлых глаза. На другом вокруг глаз вдруг обнаружились веки, на переносице видна шерсть. Если это одна татуировка, какая фотография не врёт? Для начала я бы посмотрел не на волка, а на руку вокруг него. Если на первом кадре вместе с шерстью исчезли складки у запястья, сравнивать по этим снимкам, сколько пигмента осталось в коже, рано.

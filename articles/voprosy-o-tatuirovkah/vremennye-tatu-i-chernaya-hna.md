@@ -1,8 +1,8 @@
 # Чем переводилка отличается от «чёрной хны»? И та и другая ведь смоется
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-vremennye-tatu-i-chernaya-hna.html](https://tattookarpov.ru/atlas-vremennye-tatu-i-chernaya-hna.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-vremennye-tatu-i-chernaya-hna.html](https://tattookarpov.ru/spravochnik-vremennye-tatu-i-chernaya-hna.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 На ярмарке рисуют дракона «на неделю». В пачке жвачки тоже бывает дракон на неделю. На руке выглядят похоже, а кожа в одном случае соприкасается с переводной картинкой, в другом с пастой непонятного состава. Слово «временная» отвечает только на вопрос, останется ли сам рисунок. Оно ничего не говорит о том, как кожа перенесёт материал.

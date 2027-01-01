@@ -1,8 +1,8 @@
 # Татуировки и лимфома: что означает «риск на 21% выше»?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-issledovanie-tatu-svyaz-ne-prichina.html](https://tattookarpov.ru/atlas-issledovanie-tatu-svyaz-ne-prichina.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-issledovanie-tatu-svyaz-ne-prichina.html](https://tattookarpov.ru/spravochnik-issledovanie-tatu-svyaz-ne-prichina.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 После такого заголовка легко услышать совсем другое: будто заболеет каждый пятый человек с татуировкой. Ничего подобного исследователи не наблюдали. Но и отмахнуться со словами «у меня обе руки забиты, всё нормально» не получится. По рукам одного человека про остальных ничего не узнаешь. Давай посмотрим, откуда взялось число.

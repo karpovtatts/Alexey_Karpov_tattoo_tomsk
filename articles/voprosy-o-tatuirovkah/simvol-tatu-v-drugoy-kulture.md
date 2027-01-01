@@ -1,8 +1,8 @@
 # Нашёл красивый знак для тату. Как понять, что он значит не только для меня?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-simvol-tatu-v-drugoy-kulture.html](https://tattookarpov.ru/atlas-simvol-tatu-v-drugoy-kulture.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-simvol-tatu-v-drugoy-kulture.html](https://tattookarpov.ru/spravochnik-simvol-tatu-v-drugoy-kulture.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 В подборке под картинкой написано «защита». Сохрани картинку, закрой подпись и посмотри ещё раз. Тебе всё ещё нравится рисунок? Тогда есть два разных вопроса. Первый: что именно тебя зацепило глазами. Второй: откуда взялось слово «защита» и кто связал его с этим изображением. Первый ответ у тебя уже есть. Со вторым не стоит спешить к мастеру.

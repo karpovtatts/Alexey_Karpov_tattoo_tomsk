@@ -1,8 +1,8 @@
 # Можно остановить сеанс, если татуировку уже начали?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-mozhno-li-ostanovit-seans.html](https://tattookarpov.ru/atlas-mozhno-li-ostanovit-seans.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-mozhno-li-ostanovit-seans.html](https://tattookarpov.ru/spravochnik-mozhno-li-ostanovit-seans.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 Да. Если тебе нужно, чтобы мастер остановился, скажи **«Стоп, пожалуйста»**. Не отдёргивай руку, пока мастер работает: сначала голос, потом, когда инструмент убран, можно изменить позу. И не трать силы на красивое объяснение. «Мне хватит» понятнее, чем «может, мы скоро закончим?»: второе легко принять за вопрос о времени.

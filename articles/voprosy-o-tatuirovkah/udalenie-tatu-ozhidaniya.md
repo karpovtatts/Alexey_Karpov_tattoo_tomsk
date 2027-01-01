@@ -1,8 +1,8 @@
 # После удаления тату кожа будет как раньше?
 
 **Автор:** [Алексей Карпов (KARPOVTATTS)](https://tattookarpov.ru/#about), тату-мастер в Томске.  
-**Оригинал:** [https://tattookarpov.ru/atlas-udalenie-tatu-ozhidaniya.html](https://tattookarpov.ru/atlas-udalenie-tatu-ozhidaniya.html)  
-**Темы:** ATLAS · Вопросы о татуировках.  
+**Оригинал:** [https://tattookarpov.ru/spravochnik-udalenie-tatu-ozhidaniya.html](https://tattookarpov.ru/spravochnik-udalenie-tatu-ozhidaniya.html)  
+**Темы:** Вопросы о татуировках.  
 **Опубликовано на сайте:** 2027-01-01  
 
 Может получиться так, что рисунок больше не видно. Обещать, что именно твоя кожа будет выглядеть в точности как до татуировки, нельзя. Тут две разные задачи: убрать заметный цвет и получить участок, который ничем не отличается от соседнего. Первая иногда решается без второй.
