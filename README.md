@@ -1,6 +1,6 @@
 # Алексей Карпов | KARPOVTATTS — статьи о татуировках в Томске
 
-**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 144 статьи из журнала KARPOVTATTS.**
+**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 154 статьи из журнала KARPOVTATTS.**
 
 [Официальный сайт](https://tattookarpov.ru/) · [О мастере](https://tattookarpov.ru/#about) · [Работы](https://tattookarpov.ru/raboty.html) · [Журнал](https://tattookarpov.ru/stati-o-tatuirovkah.html) · [Написать в VK](https://vk.me/karpovtatts) · [Telegram](https://t.me/karpovtatts)
 
@@ -211,6 +211,19 @@
 - [Должна ли татуировка иметь глубокий смысл?](articles/psihologiya-vybora/tatuirovka-so-smyslom-ili-krasivaya.md)
 - [Что делать, если старая татуировка больше не про меня?](articles/psihologiya-vybora/staraya-tatuirovka-bolshe-ne-pro-menya.md)
 - [Татуировка на всю жизнь, а вкусы меняются. Как с этим быть?](articles/psihologiya-vybora/tatuirovka-na-vsyu-zhizn-a-vkus-menyaetsya.md)
+
+### ATLAS · Вопросы о татуировках (10)
+
+- [Кожа обновляется. Почему тогда татуировка не смывается?](articles/atlas/pochemu-tatu-ne-smyvaetsya.md)
+- [Чем переводилка отличается от «чёрной хны»? И та и другая ведь смоется](articles/atlas/vremennye-tatu-i-chernaya-hna.md)
+- [После удаления тату кожа будет как раньше?](articles/atlas/udalenie-tatu-ozhidaniya.md)
+- [Ребёнок рисует татуировки в тетради. Что спросить вместо «зачем тебе это»?](articles/atlas/rebenok-risuet-tatu-na-bumage.md)
+- [Можно остановить сеанс, если татуировку уже начали?](articles/atlas/mozhno-li-ostanovit-seans.md)
+- [Я хочу татуировку, но не хочу своё фото в портфолио. Как сказать?](articles/atlas/tatu-i-soglasie-na-foto.md)
+- [«Я смогу здесь сесть и потом встать?» Как проверить тату-студию до записи](articles/atlas/tatu-i-dostupnost-studii.md)
+- [Нашёл красивый знак для тату. Как понять, что он значит не только для меня?](articles/atlas/simvol-tatu-v-drugoy-kulture.md)
+- [Это зажившая татуировка или просто удачное фото?](articles/atlas/kak-proverit-foto-zazhivshey-tatu.md)
+- [Татуировки и лимфома: что означает «риск на 21% выше»?](articles/atlas/issledovanie-tatu-svyaz-ne-prichina.md)
 
 ## Редакционная политика и происхождение материалов
 
