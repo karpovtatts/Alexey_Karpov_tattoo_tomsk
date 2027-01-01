@@ -1,6 +1,6 @@
 # Алексей Карпов | KARPOVTATTS — статьи о татуировках в Томске
 
-**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 124 статьи из журнала KARPOVTATTS.**
+**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 144 статьи из журнала KARPOVTATTS.**
 
 [Официальный сайт](https://tattookarpov.ru/) · [О мастере](https://tattookarpov.ru/#about) · [Работы](https://tattookarpov.ru/raboty.html) · [Журнал](https://tattookarpov.ru/stati-o-tatuirovkah.html) · [Написать в VK](https://vk.me/karpovtatts) · [Telegram](https://t.me/karpovtatts)
 
@@ -188,6 +188,29 @@
 
 - [Как проходит долгий тату-сеанс: примерка, работа и паузы](articles/drugie-temy/kak-prohodit-dolgiy-tatu-seans.md)
 - [Бактерии в закрытой тату-краске: что значит надпись «стерильно»](articles/drugie-temy/bakterii-v-zakrytoy-tatu-kraske.md)
+
+### Психология выбора татуировки (20)
+
+- [Родители против татуировки: как поговорить с ними без скандала](articles/psihologiya-vybora/roditeli-protiv-tatuirovki.md)
+- [Хочу татуировку в 15–17 лет: что делать, если родители запрещают](articles/psihologiya-vybora/tatuirovka-v-15-17-let.md)
+- [Мне уже 18, но родители всё ещё против татуировки: самостоятельность и личные границы](articles/psihologiya-vybora/mne-18-roditeli-protiv-tatu.md)
+- [Почему после запрета татуировку хочется ещё сильнее: психология сопротивления](articles/psihologiya-vybora/posle-zapreta-hochetsya-tatu.md)
+- [Как говорить о татуировке, чтобы тебя услышали: метод Маршалла Розенберга](articles/psihologiya-vybora/kak-govorit-o-tatu-rozenberg.md)
+- [Муж или жена против татуировки: где компромисс, а где контроль?](articles/psihologiya-vybora/partner-protiv-tatu.md)
+- [Боюсь осуждения друзей и коллег: как принять собственное решение о татуировке](articles/psihologiya-vybora/boyus-osuzhdeniya-tatu.md)
+- [Татуировка и карьера: что известно о предубеждениях работодателей](articles/psihologiya-vybora/tatu-i-karera.md)
+- [Татуировки после 40 и 50 лет: почему кажется, что уже поздно](articles/psihologiya-vybora/tatu-posle-40-50.md)
+- [Хочу татуировку, но боюсь разочаровать близких](articles/psihologiya-vybora/boyus-razocharovat-blizkih.md)
+- [Хочу татуировку, но не могу выбрать: почему сотня эскизов не помогает](articles/psihologiya-vybora/peregruzka-vyborom-tatu.md)
+- [Как отличить собственное желание сделать татуировку от моды и желания понравиться](articles/psihologiya-vybora/svoe-zhelanie-ili-moda.md)
+- [Боюсь, что пожалею о татуировке: о чём говорят исследования](articles/psihologiya-vybora/strah-pozhalet-o-tatuirovke.md)
+- [Почему мы годами откладываем первую татуировку](articles/psihologiya-vybora/pochemu-otkladyvayut-pervuyu-tatu.md)
+- [Страх ошибиться с татуировкой: где заканчивается требовательность и начинается перфекционизм](articles/psihologiya-vybora/perfektsionizm-i-strah-oshibki-tatu.md)
+- [Может ли татуировка изменить отношение к собственному телу?](articles/psihologiya-vybora/tatuirovka-i-otnoshenie-k-svoemu-telu.md)
+- [Татуировка после расставания: оставить память или отметить перемены?](articles/psihologiya-vybora/tatuirovka-posle-rasstavaniya.md)
+- [Должна ли татуировка иметь глубокий смысл?](articles/psihologiya-vybora/tatuirovka-so-smyslom-ili-krasivaya.md)
+- [Что делать, если старая татуировка больше не про меня?](articles/psihologiya-vybora/staraya-tatuirovka-bolshe-ne-pro-menya.md)
+- [Татуировка на всю жизнь, а вкусы меняются. Как с этим быть?](articles/psihologiya-vybora/tatuirovka-na-vsyu-zhizn-a-vkus-menyaetsya.md)
 
 ## Редакционная политика и происхождение материалов
 
