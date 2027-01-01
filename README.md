@@ -74,7 +74,7 @@
 - [Файнлайн через пять лет: сколько места оставить между линиями](articles/stili/intervaly-liniy-faynlain.md)
 - [Акварельная тату: как подобрать палитру под свой тон кожи](articles/stili/palitra-akvareli-i-ton-kozhi.md)
 - [Акварельная тату с контуром или без: что держит форму](articles/stili/akvarel-s-konturom-ili-bez.md)
-- [Акварельная тату через 10–14 лет: что можно узнать по фотографиям](articles/stili/akvarelnaya-tatu-cherez-desyat-let.md)
+- [Акварельная татуировка: как сохранить читаемость лёгкого рисунка](articles/stili/akvarelnaya-tatu-cherez-desyat-let.md)
 - [Серые полутона в тату-реализме: как сохранить объём](articles/stili/serye-polutona-v-realizme.md)
 - [Микрореализм через год: как проверить детали по паре снимков](articles/stili/mikrorealizm-cherez-god.md)
 - [Реализм или графика — что выбрать](articles/stili/realizm-ili-grafika-tatu.md)
