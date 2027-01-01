@@ -1,6 +1,6 @@
 # Алексей Карпов | KARPOVTATTS — статьи о татуировках в Томске
 
-**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 174 статьи из журнала KARPOVTATTS.**
+**Авторская библиотека о татуировке, композиции и осознанном выборе мастера. 177 статей из журнала KARPOVTATTS.**
 
 [Официальный сайт](https://tattookarpov.ru/) · [О мастере](https://tattookarpov.ru/#about) · [Работы](https://tattookarpov.ru/raboty.html) · [Журнал](https://tattookarpov.ru/stati-o-tatuirovkah.html) · [Написать в VK](https://vk.me/karpovtatts) · [Telegram](https://t.me/karpovtatts)
 
@@ -23,8 +23,10 @@
 
 Всё содержание сгруппировано по основной рубрике. Дополнительные темы указаны внутри каждой статьи.
 
-### Эскизы, анатомия и композиция (32)
+### Эскизы, анатомия и композиция (34)
 
+- [Как связать два сюжета татуировки без случайного декоративного фона](articles/eskizy-i-kompozitsiya/kak-svyazat-dva-syuzheta-tatu-bez-fona.md)
+- [Как определить главный визуальный центр татуировки: карта иерархии](articles/eskizy-i-kompozitsiya/vizualnyy-tsentr-tatu-karta-ierarhii.md)
 - [Тату на голени и икре: как выбрать композицию, которая работает в движении](articles/eskizy-i-kompozitsiya/tatu-na-goleni-ikre-kompozitsiya.md)
 - [Мужская татуировка на плече: как построить крупный рисунок с переходом на бицепс и спину](articles/eskizy-i-kompozitsiya/muzhskaya-tatu-na-pleche-perehod-rukav.md)
 - [Тату ворон: как построить выразительный силуэт и передать полёт](articles/eskizy-i-kompozitsiya/tatu-voron-znachenie-krylo-kompozitsiya.md)
@@ -58,8 +60,9 @@
 - [Как проверить читаемость татуировки с двух метров?](articles/eskizy-i-kompozitsiya/kak-proverit-chitaemost-tatu-s-dvuh-metrov.md)
 - [Почему мозг узнаёт лицо по пятнам, даже если мелкие детали пропали?](articles/eskizy-i-kompozitsiya/pochemu-mozg-uznaet-litso-po-pyatnam.md)
 
-### Стили и художественный язык (18)
+### Стили и художественный язык (19)
 
+- [Как проверить единый свет в сложной тату-композиции](articles/stili/edinyi-svet-v-tatu-kompozitsii.md)
 - [Киберсигилизм: где визуальный эффект подменяет художественное решение](articles/stili/kibersigilizm-kritika.md)
 - [Киберсигилизм в татуировке: что это за стиль и откуда он взялся](articles/stili/kibersigilizm-chto-eto.md)
 - [Тату волк: как сохранить характер взгляда и форму морды](articles/stili/tatu-volk-portret-vzglyad-i-sherst.md)
